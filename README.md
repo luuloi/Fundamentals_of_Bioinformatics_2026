@@ -17,10 +17,10 @@
 ##
 
 ## **Module 1: Review Molecular Biology, PCR and Sequencing Techniques**
-### **Lecture 1: Central Dogma and DNA/RNA/Protein in Molecular Biology [Loi - 23/05/2026]**
+### **Lecture 1: Central Dogma and DNA/RNA/Protein in Molecular Biology [Loi]**
 - [PPT with Quizzes](Lecture_01/Lecture_01_The_Central_Dogma_Review.pdf)
 - [Youtube record](https://youtu.be/IgNab0XOWpw)
-### **Lecture 2: PCR and Applications [Loi - 26-27/05/2026]**
+### **Lecture 2: PCR and Applications [Loi]**
 - Lecture, Quizzes and Homework: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1FdqGKeCNgGJ2qnB-8UJpV-eJWH-lVZr0?usp=sharing)
 - [Youtube record](https://youtu.be/raJz5Bjp9C8)
 - Basic commands (echo, =, tr, printf, seq, '$()' and '$')
@@ -33,28 +33,28 @@
 - awk: Examples and Homework [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1h3-Jgspi2quJprcRFhm7fXXeFLi2WydX?usp=sharing)
 ##
 ## **Module 2: The Linux Environment & Data Retrieval**
-### **Lecture 4: Introduction to Linux and Google Colab [Dan - 24/05/2026]**
+### **Lecture 4: Introduction to Linux and Google Colab [Dan]**
 - Theory: The importance of the command line in modern biotechnology and high-throughput data analysis. The file system hierarchy.
 - Practice:
   + Setting up Google Colab for Bash using the %%bash magic cell. Basic commands (pwd, ls, cd, mkdir, mv, touch, cp, echo, cut, paste, grep, >, >>, wget, sort, |, cat, head, tail, wc).
   + Homwwork  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1am6SY7Ihn6TAbq7z9DuGovAOX69rJwo9)
 + [Linux Commandline CheatSheet](https://www.digitalocean.com/community/tutorials/linux-commands)
-### **Lecture 5: Parsing Biological Text Files [Dan - 31/05/2026]**
-- [Theory:](/Lecture_05/NCBI%20Database.pdf)
+### **Lecture 5: NCBI Databases and Parsing Biological Text Files [Dan]**
+- [Theory](Lecture_05/NCBI%20Database.pdf)
   + Introduction to Nucleotide and Genome Database at NCBI
   + Standard biological data formats (FASTA, FASTQ, GenBank).
   + The concept of standard input, output, and piping.
 - Practice: Using cat, head, tail, wc, and grep. Counting sequences in a multi-FASTA file using grep -c. [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1edgfVQXnEOqZc4E6LUVO8MrnUXRxlC2t?usp=sharing)
 - Quiz: Recognizing FASTA format structures and correctly using pipes (|).
 - Homework: Download a multi-FASTA file via a provided link using wget. Use grep and wc to report the total number of sequences and extract only the header lines into a new file.
-### **Lecture 6: Programmatic Database Access with EDirect [Dan/Phuc - 02/06/2026]**
+### **Lecture 6: Programmatic Database Access with EDirect [Dan/Phuc]**
 - [Theory:](Lecture_06/Lecture_06_Programmatic_Database_Access_with_EDirect.pdf) Programmatic Database Access with EDirect
 - Practice (Colab): Installing EDirect in Colab. Using esearch -db nucleotide -query "term" | efetch -format fasta to download specific genes. [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1j2ZTk4NtOYawfG0uCcd018BRpLdiDnyQ?usp=sharing)
 - Quiz: Constructing boolean search queries for NCBI and EDirect tool functions.
 - Homework: Write a one-line bash command to search for the human BRCA1 mRNA sequence and download it directly into a file named brca1_human.fasta.
 ##
 ## **Module 3: Sequence Alignment and BLAST+**
-### **Lecture 7: Principles of Sequence Alignment** [Loi - 07/06/2026]
+### **Lecture 7: Principles of Sequence Alignment** [Loi]
 - **Theory:**
   + Homology, identity, and similarity. Global (Needleman-Wunsch) vs. Local (Smith-Waterman) alignment. Scoring matrices and gap penalties.
   + [PDF: Global vs Local Alignment](Lecture_07/Lecture_07_Global_vs_Local_Alignment.pdf)
@@ -65,7 +65,7 @@
 - **Quiz:** Global vs. local alignment use cases; how gap penalties affect alignment scores.
 - **Homework:** Write a short bash script utilizing `awk` that reads a sequence file and prints the total number of 'A', 'T', 'G', and 'C' nucleotides.
 
-### **Lecture 8: Installing and Configuring Local BLAST+** [Dan/Loi - 06/06/2026]
+### **Lecture 8: Installing and Configuring Local BLAST+** [Dan/Loi]
 - [**Theory**](Lecture_08/Basic_Local_Alignment.pdf) How the BLAST algorithm works heuristically. Understanding the differences between `blastn`, `blastp`, and `blastx`.
 - **Practice (Colab):**
   + Using `apt-get install ncbi-blast+`. Creating a custom local BLAST database using `makeblastdb`.
@@ -77,7 +77,7 @@
   + Download a bacterial genome (FASTA) via `wget`. Use `makeblastdb` to format it as a nucleotide database.
   + [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1vumPUmW52kyz8qG5Z5TdyAku3ZsxuGc9?usp=sharing)
 
-### **Lecture 9: Executing and Parsing BLAST Searches** [Loi - 09/06/2026]
+### **Lecture 9: Executing and Parsing BLAST Searches** [Loi]
 - **Theory:**
   + Understanding E-values, bit scores, and alignment outputs.
   + [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/12PMqEAm0QK9epmGwMvIIsZIWh9IjFG53?usp=sharing)
@@ -91,7 +91,7 @@
 ##
 
 ### **Module 4: Multiple Sequence Alignment (MSA)**
-### **Lecture 10: MSA Algorithms** [Loi - 13/06/2026]
+### **Lecture 10: MSA Algorithms** [Loi]
 - **Theory:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1DjHBxA4uR781xqwzjcDoj_EjzGMYBSAI?usp=sharing)
      + Progressive alignment methods.
      + Why MSA is crucial for identifying conserved domains and evolutionary relationships.
@@ -103,13 +103,13 @@
      + Use EDirect to download 5 homologous sequences of the same gene across different species.
      + Combine them into a single file using `cat`.
 
-### **Lecture 11: Running Clustal Omega via CLI** [Dan/Phuc - 14/06/2026]
+### **Lecture 11: Running Clustal Omega via CLI** [Dan/Phuc]
 - [**Theory:**](Lecture_11/Interpret_clustal_omega.pdf) Guide trees and hidden Markov models (HMMs) in alignment tools.
 - **Practice (Colab):** Running `clustalo -i input.fasta -o output.aln --outfmt=clustal`. Reviewing the alignment using `cat` and `less`.
 - **Quiz:** Command line flags for Clustal Omega and interpreting Clustal format (* vs . vs : symbols).
 - **Homework:** Run Clustal Omega on the multi-FASTA file generated in Lecture 7. Output the file in both Clustal and FASTA formats.
 
-### **Lecture 12: Alignment Trimming and Processing** [Dan/Phuc - 16/06/2026]
+### **Lecture 12: Alignment Trimming and Processing** [Dan/Phuc]
 - **Theory:** The impact of poor alignments on downstream analyses. Identifying reliable blocks.
 - **Practice (Colab):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1UVZc9XEs-HhK3ylsD6TGW_y7QoMetdy5?usp=sharing)
 Installing and using a command-line trimmer (like `trimal`) to remove poorly aligned regions and gaps.
@@ -118,7 +118,7 @@ Installing and using a command-line trimmer (like `trimal`) to remove poorly ali
 ##
 
 ## **Module 5: Primer and Probe Design**
-### **Lecture 13: Thermodynamics of PCR Design** [Loi - 20/06/2026]
+### **Lecture 13: Thermodynamics of PCR Design** [Loi]
 - **Theory:**
   + PCR kinetics. Rules for designing optimal primers and TaqMan probes (length, melting temperature $T_m$, GC content, avoiding secondary structures).
   + [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1nXsMs_k_CN2IZ4hYF68p-gHEVblV3vdG?usp=sharing)
@@ -130,7 +130,7 @@ Installing and using a command-line trimmer (like `trimal`) to remove poorly ali
   + Create a Bash script that takes a 20-base primer string as an argument and outputs its GC% and estimated T_m.
   + [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1nXsMs_k_CN2IZ4hYF68p-gHEVblV3vdG?usp=sharing)
 
-### **Lecture 14: Automated Design with Primer3** [Loi - 21/06/2026]
+### **Lecture 14: Automated Design with Primer3** [Loi]
 - **Theory:**
   + Primer3 core algorithms. Specificity, off-target binding penalties, and multiplexing constraints.
   + [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1p1H-LsVve8SOcMpHHXBrGIRYq06lRF0E?usp=sharing)
@@ -144,7 +144,7 @@ Installing and using a command-line trimmer (like `trimal`) to remove poorly ali
   + Write a Primer3 input file for a target sequence to design an amplicon between 150-250bp. Run Primer3 and extract the top forward and reverse primer sequences using `grep`.
   + [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1p1H-LsVve8SOcMpHHXBrGIRYq06lRF0E?usp=sharing)
 
-### **Lecture 15: In-Silico PCR Validation** [Loi - 23/06/2026]
+### **Lecture 15: In-Silico PCR Validation** [Loi]
 - **Theory:**
   + Ensuring primers do not bind off-target. Utilizing bioinformatics to simulate PCR before lab work.
   + [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1kD5FUk7XnUbhMg4o7LVtn3xdOgKamzHj?usp=sharing)
@@ -160,7 +160,7 @@ Installing and using a command-line trimmer (like `trimal`) to remove poorly ali
 ##
 
 ## **Module 6: Phylogenetics**
-### **Lecture 16: Fundamentals of Phylogenetics** [Loi - 27/06/2026]
+### **Lecture 16: Fundamentals of Phylogenetics** [Loi]
 - **Theory:**
   + Anatomy of a tree (nodes, branches, clades).
   + Distance-matrix (Neighbour Joining Tree and UPGMA) vs. Character-based (Maximum Parsimony and Maximum Likelihood) methods.
@@ -175,7 +175,7 @@ Installing and using a command-line trimmer (like `trimal`) to remove poorly ali
   + Manually draw the tree represented by a provided Newick string: `((Human:0.1,Chimp:0.2):0.3,Mouse:0.5);.
   + [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1Wk4w3-90yy6Nsslnalx-dmPu57K4ILDC?usp=sharing)
 
-### **Lecture 17: Tree Construction via Command Line** [Dan - 28/06/2026]
+### **Lecture 17: Tree Construction via Command Line** [Dan]
 - [**Theory:**](Lecture_17/UI_phylogenetic_tree.pdf) Bootstrapping and statistical confidence in clades.
 - **Practice (Colab):**
   + Installing FastTree (`apt-get install fasttree`). Generating a Maximum Likelihood tree from an MSA file generated in Lecture 11.
@@ -185,13 +185,13 @@ Installing and using a command-line trimmer (like `trimal`) to remove poorly ali
 ##
 
 ## **Module 7: Automation & Capstone**
-### **Lecture 18: Bash Scripting for Pipelines** [Dan/Phuc - 28/06/2026]
+### **Lecture 18: Bash Scripting for Pipelines** [Dan/Phuc]
 - [**Theory:**]() The philosophy of reproducible bioinformatics. Using variables, loops (`for`, `while`), and conditional statements (`if`) in Bash.
 - **Practice (Colab):** Writing a loop to automate BLAST searches for 10 different sequence files sequentially.
 - **Quiz:** Bash scripting syntax (variable assignment, loop structure).
 - **Homework:** Write a Bash `for` loop that iterates over three FASTA files, counts the sequences in each, and appends the results to a log file.
 
-### **Lecture 19: Capstone Project Lab** [Loi - 28/06/2026]
+### **Lecture 19: Capstone Project Lab** [Loi]
 - **Theory:** System integration. Reviewing how individual tools chain together.
 - **Practice (Colab):** Writing a single, executable shell script (`analyze_gene.sh`) that:
 1. Downloads a gene family using EDirect.
@@ -200,7 +200,7 @@ Installing and using a command-line trimmer (like `trimal`) to remove poorly ali
 - **Quiz:** Final comprehensive review of the command-line pipeline.
 - **Homework (Final Submission):** Submit the fully functional `analyze_gene.sh` script, properly commented, along with the output files generated by running it in Google Colab.
 ##
-### **Lecture 20: Pre-Test** [Loi - 29&30/06/2026]
+### **Lecture 20: Pre-Test** [Loi]
 - [Pre-Test 0: 50 Multiple-Choice Questions](https://notebooklm.google.com/notebook/4c05873c-56fa-4a58-a47a-7ef9c0691721/artifact/15647063-f80f-45cc-be0f-d79600247896?utm_source=nlm_web_share&utm_medium=google_oo&utm_campaign=art_share_1&utm_content=&utm_smc=nlm_web_share_google_oo_art_share_1_)
 - [Pre-Test 1: Linux Command Line and Bash Script (Module 1.1)](https://docs.google.com/forms/d/e/1FAIpQLSdZvCm90EgE_aS75roEbEqXlmRNnbWxYYa_wQNmwQ1czhIknA/viewform)
 - [Pre-Test 2: Linux Command Line and Bash Script (Module 1.2 & 2.1)](https://docs.google.com/forms/d/e/1FAIpQLSfM5-hgrgwTXivR018neoZsXixMsD6QLrrMB8Cwr4ArssXZTQ/viewform)
@@ -210,12 +210,12 @@ Installing and using a command-line trimmer (like `trimal`) to remove poorly ali
 - [Pre-Test 7: Multiple Sequence Alignment (MSA) and Clustal Omega (Module 5.2 & Module 6)](https://docs.google.com/forms/d/e/1FAIpQLSdfk7ImdKiOKWZ9Q4TleltRyeuYnWd80p5WSmyT8jPHa8IkmQ/viewform)
 - [Pre-Test 8: BLAST and Phylogenetic Analysis (Module 5.2 & Module 6)](https://docs.google.com/forms/d/e/1FAIpQLSdfk7ImdKiOKWZ9Q4TleltRyeuYnWd80p5WSmyT8jPHa8IkmQ/viewform)
 ---
-### **Lecture 21: Post-Test [Loi - 01/07/2026]**
+### **Lecture 21: Post-Test [Loi]**
 - [Post-Test 1: 50 Multiple-Choice Questions](https://notebooklm.google.com/notebook/4c05873c-56fa-4a58-a47a-7ef9c0691721/artifact/7cb5aaa5-b936-4283-aada-e1477fdff6b1?utm_source=nlm_web_share&utm_medium=google_oo&utm_campaign=art_share_1&utm_content=&utm_smc=nlm_web_share_google_oo_art_share_1_)
 - [Post-Test 2: 56 Multiple-Choice Questions](https://notebooklm.google.com/notebook/4c05873c-56fa-4a58-a47a-7ef9c0691721/artifact/6a0e33fc-1863-42b4-ae34-33b8e53d31c3?utm_source=nlm_web_share&utm_medium=google_oo&utm_campaign=art_share_1&utm_content=&utm_smc=nlm_web_share_google_oo_art_share_1_)
 - [Post-Test 3: 30 Multiple-Choice Questions](https://notebooklm.google.com/notebook/4c05873c-56fa-4a58-a47a-7ef9c0691721/artifact/23011a6e-0a45-4a83-b022-582282745659?utm_source=nlm_web_share&utm_medium=google_oo&utm_campaign=art_share_1&utm_content=&utm_smc=nlm_web_share_google_oo_art_share_1_)
 ##
-### **Lecture 22: Review Phylogenetic Tree and Evolution [Loi - 01/07/2026]**
+### **Lecture 22: Review Phylogenetic Tree and Evolution [Loi]**
 ![17bp missing in snake](Lecture_22/hinh_on_tap.png)
 ###
 Reference:
@@ -223,9 +223,9 @@ Reference:
 - https://www.cell.com/cms/10.1016/j.cell.2016.09.028/attachment/137e2323-216b-446e-869c-32653f4064c5/mmc1.pdf
 ##
 ### Điểm Thường Kỳ
-### [K24A](https://docs.google.com/spreadsheets/d/1Sv3bn-W47mRrAdfO6JlajNVaFgsPhSaSSvoY614O8yQ/edit?gid=0#gid=0)
-### [K24B](https://docs.google.com/spreadsheets/d/1rgbPqzSZK3RrCzjNa9_xUTao5P6GFmVLJ4LeFY0QXas/edit?gid=0#gid=0)
+### [K25A](https://docs.google.com/spreadsheets/d/1Sv3bn-W47mRrAdfO6JlajNVaFgsPhSaSSvoY614O8yQ/edit?gid=0#gid=0)
+### [K25B](https://docs.google.com/spreadsheets/d/1rgbPqzSZK3RrCzjNa9_xUTao5P6GFmVLJ4LeFY0QXas/edit?gid=0#gid=0)
 
-## **Final Exam: Multiple Choice** [Uni - ??/??/2026]
+## **Final Exam: Multiple Choice** [Uni]
 
 
