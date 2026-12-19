@@ -66,7 +66,7 @@
 - **Quiz:** Global vs. local alignment use cases; how gap penalties affect alignment scores.
 - **Homework:** Write a short bash script utilizing `awk` that reads a sequence file and prints the total number of 'A', 'T', 'G', and 'C' nucleotides.
 
-### **Lecture 8: Installing and Configuring Local BLAST+** [Dan/Loi]
+### **Lecture 8: Installing and Configuring Local BLAST+** [Dan]
 - [**Theory**](Lecture_08/Basic_Local_Alignment.pdf) How the BLAST algorithm works heuristically. Understanding the differences between `blastn`, `blastp`, and `blastx`.
 - **Practice (Colab):**
   + Using `apt-get install ncbi-blast+`. Creating a custom local BLAST database using `makeblastdb`.
