@@ -77,6 +77,7 @@
   + Steps to format a FASTA file into a BLAST-searchable database.
   + Download a bacterial genome (FASTA) via `wget`. Use `makeblastdb` to format it as a nucleotide database.
   + [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/19CoCo5UOk88ihIrrU_hFFrNNY5PAHpoT?usp=sharing)
+- [**Homework**](https://github.com/gdw-workshop/2018_GDW_Workshop/blob/master/exercises/Blast_exercise.md)
 
 ### **Lecture 9: Executing and Parsing BLAST Searches** [Loi]
 - **Theory:**
