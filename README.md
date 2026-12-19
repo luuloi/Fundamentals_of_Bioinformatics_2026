@@ -64,8 +64,12 @@
   + awk with Examples and Homework [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1h3-Jgspi2quJprcRFhm7fXXeFLi2WydX?)
   + Advanced text processing with `awk` to calculate GC content from a FASTA sequence downloaded in the previous lecture. 
 - **Quiz:** Global vs. local alignment use cases; how gap penalties affect alignment scores.
-- **Homework:** Write a short bash script utilizing `awk` that reads a sequence file and prints the total number of 'A', 'T', 'G', and 'C' nucleotides.
-
+- **Homework:**
+  + [awk] Write a short bash script utilizing `awk` that reads a sequence file and prints the total number of 'A', 'T', 'G', and 'C' nucleotides.
+  + [BLAST 1](https://teaching.healthtech.dtu.dk/22111/index.php/Exercise:_BLAST)
+  + [BLAST 2](https://sites.google.com/view/zoologybioinfo/exercise-8)
+  + [BLAST 3](https://community.gep.wustl.edu/repository/course_materials_WU/annotation/Detecting_Interpreting_Genetic_Homology.pdf)
+  
 ### **Lecture 8: Installing and Configuring Local BLAST+** [Dan]
 - [**Theory**](Lecture_08/Basic_Local_Alignment.pdf) How the BLAST algorithm works heuristically. Understanding the differences between `blastn`, `blastp`, and `blastx`.
 - **Practice (Colab):**
