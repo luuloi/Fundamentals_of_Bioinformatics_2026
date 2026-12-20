@@ -113,7 +113,7 @@
 - **Quiz:** Command line flags for Clustal Omega and interpreting Clustal format (* vs . vs : symbols).
 - **Homework:** Run Clustal Omega on the multi-FASTA file generated in Lecture 7. Output the file in both Clustal and FASTA formats.
 
-### **Lecture 12: Alignment Trimming and Processing** [Dan/Phuc]
+### **Lecture 12: Multiple Sequence Alignment Trimming and Processing** [Dan/Phuc]
 - **Theory:** The impact of poor alignments on downstream analyses. Identifying reliable blocks.
 - **Practice (Colab):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1UVZc9XEs-HhK3ylsD6TGW_y7QoMetdy5?usp=sharing)
 Installing and using a command-line trimmer (like `trimal`) to remove poorly aligned regions and gaps.
