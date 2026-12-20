@@ -198,7 +198,7 @@ Installing and using a command-line trimmer (like `trimal`) to remove poorly ali
 ### **Lecture 19: Capstone Project Lab** [Loi]
 - **Theory:** System integration. Reviewing how individual tools chain together.
 - **Practice (Colab):** Writing a single, executable shell script (`analyze_gene.sh`) that:
-1. [From search NCBI Datanases to BLAST](https://www.cgl.ucsf.edu/Outreach/Workshops/BayGenomics_traveling_tutorial/Blast_Exercises_v5.pdf)
+1. [From search NCBI Databases to BLAST](https://www.cgl.ucsf.edu/Outreach/Workshops/BayGenomics_traveling_tutorial/Blast_Exercises_v5.pdf)
 2. Downloads a gene family using EDirect and Aligns them using Clustal Omega.
 3. Builds a phylogenetic tree using FastTree.
 - **Quiz:** Final comprehensive review of the command-line pipeline.
