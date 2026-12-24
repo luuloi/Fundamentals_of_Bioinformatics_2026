@@ -103,9 +103,11 @@
      + Installing Clustal Omega via `apt-get install clustalo`.
      + Preparing unaligned multi-FASTA files for input.
 - **Quiz:** Progressive alignment pitfalls and the biological significance of conserved columns.
-- **Homework:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1DjHBxA4uR781xqwzjcDoj_EjzGMYBSAI?usp=sharing)
-     + Use EDirect to download 5 homologous sequences of the same gene across different species.
-     + Combine them into a single file using `cat`.
+- **Homework:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1HsEkZ_Cb_rlUu80cS7Ux2uOFStC82nOr?usp=sharing)
+     + One extra exercise:
+       - Use EDirect to download 5 homologous sequences of the same gene across 12 different species (5 _bacillus subtilis_, 5 _E.coli_ and 2 _pseudomonas aeruginosa_).
+       - Then combine them into a single file using `cat`.
+       - Do the MSA
 
 ### **Lecture 11: Running Clustal Omega via CLI** [Dan/Phuc]
 - [**Theory:**](Lecture_11/Interpret_clustal_omega.pdf) Guide trees and hidden Markov models (HMMs) in alignment tools.
