@@ -105,7 +105,7 @@
 - **Quiz:** Progressive alignment pitfalls and the biological significance of conserved columns.
 - **Homework:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1HsEkZ_Cb_rlUu80cS7Ux2uOFStC82nOr?usp=sharing)
      + One extra exercise:
-       - Use EDirect to download 5 homologous sequences of the same gene across 12 different species (5 _bacillus subtilis_, 5 _E.coli_ and 2 _pseudomonas aeruginosa_).
+       - Use EDirect to download 12 homologous sequences of the same gene across 12 different species (5 _bacillus subtilis_, 5 _E.coli_ and 2 _pseudomonas aeruginosa_).
        - Then combine them into a single file using `cat`.
        - Do the MSA
 
