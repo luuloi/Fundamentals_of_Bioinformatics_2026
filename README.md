@@ -109,13 +109,13 @@
        - Then combine them into a single file using `cat`.
        - Do the MSA
 
-### **Lecture 11: Running Clustal Omega via CLI** [Dan/Phuc]
+### **Lecture 11: Running Clustal Omega via CLI** [Dan]
 - [**Theory:**](Lecture_11/Interpret_clustal_omega.pdf) Guide trees and hidden Markov models (HMMs) in alignment tools.
 - **Practice (Colab):** Running `clustalo -i input.fasta -o output.aln --outfmt=clustal`. Reviewing the alignment using `cat` and `less`.
 - **Quiz:** Command line flags for Clustal Omega and interpreting Clustal format (* vs . vs : symbols).
 - **Homework:** Run Clustal Omega on the multi-FASTA file generated in Lecture 7. Output the file in both Clustal and FASTA formats.
 
-### **Lecture 12: Multiple Sequence Alignment Trimming and Processing** [Dan/Phuc]
+### **Lecture 12: Multiple Sequence Alignment Trimming and Processing** [Dan]
 - **Theory:** The impact of poor alignments on downstream analyses. Identifying reliable blocks.
 - **Practice (Colab):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1UVZc9XEs-HhK3ylsD6TGW_y7QoMetdy5?usp=sharing)
 Installing and using a command-line trimmer (like `trimal`) to remove poorly aligned regions and gaps.
