@@ -106,8 +106,8 @@
 - **Homework:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1HsEkZ_Cb_rlUu80cS7Ux2uOFStC82nOr?usp=sharing)
 
 ### **Lecture 11: Running Clustal Omega via CLI** [Dan]
-- [**Theory:**](Lecture_11/Interpret_clustal_omega.pdf) https://www.ebi.ac.uk/jdispatcher/msa/clustalo
-- [**Practice (Colab):**](https://colab.research.google.com/drive/1J_WICtZahjqZYRcYwuUjWuyTeY5dbkyI?usp=sharing) Running ClustalW
+- [**Theory:**](Lecture_11/Interpret_clustal_omega.pdf) running web clustalo (https://www.ebi.ac.uk/jdispatcher/msa/clustalo)
+- [**Practice (Colab):**](https://colab.research.google.com/drive/1J_WICtZahjqZYRcYwuUjWuyTeY5dbkyI?usp=sharing) Running local ClustalW (on Google Computer)
 - **Homework:**
   + Use EDirect to download 12 homologous sequences of the same gene across 12 different species (5 _bacillus subtilis_, 5 _E.coli_ and 2 _pseudomonas aeruginosa_).
   + Then combine them into a single file using `cat`.
