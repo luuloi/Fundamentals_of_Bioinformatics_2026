@@ -108,7 +108,6 @@
 ### **Lecture 11: Running Clustal Omega via CLI** [Dan]
 - [**Theory:**](Lecture_11/Interpret_clustal_omega.pdf) https://www.ebi.ac.uk/jdispatcher/msa/clustalo
 - [**Practice (Colab):**](https://colab.research.google.com/drive/1J_WICtZahjqZYRcYwuUjWuyTeY5dbkyI?usp=sharing) Running ClustalW
-- **Quiz:** Command line flags for Clustal Omega and interpreting Clustal format (* vs . vs : symbols).
 - **Homework:**
        - Use EDirect to download 12 homologous sequences of the same gene across 12 different species (5 _bacillus subtilis_, 5 _E.coli_ and 2 _pseudomonas aeruginosa_).
        - Then combine them into a single file using `cat`.
