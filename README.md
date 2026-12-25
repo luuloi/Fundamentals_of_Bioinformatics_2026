@@ -104,16 +104,15 @@
      + Preparing unaligned multi-FASTA files for input.
 - **Quiz:** Progressive alignment pitfalls and the biological significance of conserved columns.
 - **Homework:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1HsEkZ_Cb_rlUu80cS7Ux2uOFStC82nOr?usp=sharing)
-     + One extra exercise:
-       - Use EDirect to download 12 homologous sequences of the same gene across 12 different species (5 _bacillus subtilis_, 5 _E.coli_ and 2 _pseudomonas aeruginosa_).
-       - Then combine them into a single file using `cat`.
-       - Do the MSA
 
 ### **Lecture 11: Running Clustal Omega via CLI** [Dan]
 - [**Theory:**](Lecture_11/Interpret_clustal_omega.pdf) https://www.ebi.ac.uk/jdispatcher/msa/clustalo
-- **Practice (Colab):** Running `clustalo -i input.fasta -o output.aln --outfmt=clustal`. Reviewing the alignment using `cat` and `less`.
+- [**Practice (Colab):**](https://colab.research.google.com/drive/1J_WICtZahjqZYRcYwuUjWuyTeY5dbkyI?usp=sharing) Running ClustalW
 - **Quiz:** Command line flags for Clustal Omega and interpreting Clustal format (* vs . vs : symbols).
-- **Homework:** Run Clustal Omega on the multi-FASTA file generated in Lecture 7. Output the file in both Clustal and FASTA formats.
+- **Homework:**
+       - Use EDirect to download 12 homologous sequences of the same gene across 12 different species (5 _bacillus subtilis_, 5 _E.coli_ and 2 _pseudomonas aeruginosa_).
+       - Then combine them into a single file using `cat`.
+       - Using ClustalW to do MSA
 
 ### **Lecture 12: Multiple Sequence Alignment Trimming and Processing** [Dan]
 - **Theory:** The impact of poor alignments on downstream analyses. Identifying reliable blocks.
