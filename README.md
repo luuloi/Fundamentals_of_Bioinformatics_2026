@@ -109,9 +109,9 @@
 - [**Theory:**](Lecture_11/Interpret_clustal_omega.pdf) https://www.ebi.ac.uk/jdispatcher/msa/clustalo
 - [**Practice (Colab):**](https://colab.research.google.com/drive/1J_WICtZahjqZYRcYwuUjWuyTeY5dbkyI?usp=sharing) Running ClustalW
 - **Homework:**
-       - Use EDirect to download 12 homologous sequences of the same gene across 12 different species (5 _bacillus subtilis_, 5 _E.coli_ and 2 _pseudomonas aeruginosa_).
-       - Then combine them into a single file using `cat`.
-       - Using ClustalW to do MSA
+  + Use EDirect to download 12 homologous sequences of the same gene across 12 different species (5 _bacillus subtilis_, 5 _E.coli_ and 2 _pseudomonas aeruginosa_).
+  + Then combine them into a single file using `cat`.
+  + Using ClustalW to do MSA.
 
 ### **Lecture 12: Multiple Sequence Alignment Trimming and Processing** [Dan]
 - **Theory:** The impact of poor alignments on downstream analyses. Identifying reliable blocks.
