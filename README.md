@@ -105,7 +105,7 @@
 - **Quiz:** Progressive alignment pitfalls and the biological significance of conserved columns.
 - **Homework:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1HsEkZ_Cb_rlUu80cS7Ux2uOFStC82nOr?usp=sharing)
 
-### **Lecture 11: Running Clustal Omega via CLI** [Dan]
+### **Lecture 11: Running Clustal Omega via web and ClustalW via CLI** [Dan]
 - [**Theory:**](Lecture_11/Interpret_clustal_omega.pdf) running web clustalo (https://www.ebi.ac.uk/jdispatcher/msa/clustalo)
 - [**Practice (Colab):**](https://colab.research.google.com/drive/1J_WICtZahjqZYRcYwuUjWuyTeY5dbkyI?usp=sharing) running local ClustalW (on Google Computer)
 - **Homework:**
