@@ -115,7 +115,7 @@
 
 ### **Lecture 12: Multiple Sequence Alignment Trimming and Processing** [Dan]
 - **Theory:** The impact of poor alignments on downstream analyses. Identifying reliable blocks.
-- **Practice (Colab):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1UVZc9XEs-HhK3ylsD6TGW_y7QoMetdy5?usp=sharing)
+- **Practice (Colab):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/11JeooZ40paiQP3o9TkmSF660RokZMgcQ?usp=sharing)
 Installing and using a command-line trimmer (like `trimal`) to remove poorly aligned regions and gaps.
 - **Quiz:** Why and when alignment trimming is necessary.
 - **Homework:** Take the alignment output from Lecture 8 and use `trimal` to remove columns with more than 30% gaps.
