@@ -99,7 +99,7 @@
 - **Theory:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1DjHBxA4uR781xqwzjcDoj_EjzGMYBSAI?usp=sharing)
      + Progressive alignment methods.
      + Why MSA is crucial for identifying conserved domains and evolutionary relationships.
-- **Practice (Colab):**[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1DjHBxA4uR781xqwzjcDoj_EjzGMYBSAI?usp=sharing)
+- **Practice (Colab):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1DjHBxA4uR781xqwzjcDoj_EjzGMYBSAI?usp=sharing)
      + Installing Clustal Omega via `apt-get install clustalo`.
      + Preparing unaligned multi-FASTA files for input.
 - **Quiz:** Progressive alignment pitfalls and the biological significance of conserved columns.
@@ -107,7 +107,7 @@
 
 ### **Lecture 11: Running Clustal Omega via web and ClustalW via CLI** [Dan]
 - [**Theory:**](Lecture_11/Interpret_clustal_omega.pdf) running web clustalo (https://www.ebi.ac.uk/jdispatcher/msa/clustalo)
-- **Practice (Colab):**[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1J_WICtZahjqZYRcYwuUjWuyTeY5dbkyI?usp=sharing) running local ClustalW (on Google Computer)
+- **Practice (Colab):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1J_WICtZahjqZYRcYwuUjWuyTeY5dbkyI?usp=sharing) running local ClustalW (on Google Computer)
 - **Homework:**
   + Use EDirect to download 12 homologous sequences of the same gene across 12 different species (5 _bacillus subtilis_, 5 _E.coli_ and 2 _pseudomonas aeruginosa_).
   + Then combine them into a single file using `cat`.
